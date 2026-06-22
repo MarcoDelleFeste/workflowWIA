@@ -1,0 +1,15 @@
+# Local distribution repository/output.
+/dists/
+
+# Local work areas and temporary material.
+/work/
+/drafts/
+/private/
+/tmp/
+/scratch/
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
